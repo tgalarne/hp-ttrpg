@@ -3,6 +3,12 @@ A single-file, offline character sheet for a Harry Potter tabletop RPG. It has b
 
 ## Changelog
 
+### 2026-12-15 (v2.1)
+**Export filenames**
+- Exported backups now include the character's name, so several characters are easy to tell apart: `hp-sheet-backup_Hermione-Granger.json`, or `hp-sheet-backup_Hermione-Granger_no-notes.json` when you leave your notes out. Spaces in the name become dashes, characters that aren't allowed in filenames are removed, and a very long name is shortened to 60 characters. With no name entered, the file is called `hp-sheet-backup.json` (or `hp-sheet-backup_no-notes.json`) as before.
+- Importing never depends on the filename, so backups exported by earlier versions still import, and so do renamed files.
+- Nothing else changed: your saved data and the contents of the export are the same as in v2.0.
+
 ### 2026-11-02 (v2.0)
 **New optional GM View for game masters**
 - Turn it on with the new **Enable GM View** switch at the top of the page. It is off by default, so players see no change. While it is on, the tabs become GM View, Notes and Reference, and the page uses a neutral grey theme instead of house colours. Turning it off brings everything back, and the roster is kept.
